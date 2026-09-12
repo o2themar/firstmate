@@ -1,0 +1,8 @@
+project=demo-project
+window=demo-window
+worktree=/tmp/demo-worktree
+harness=claude
+backend=tmux
+kind=ship
+mode=no-mistakes
+yolo=off
