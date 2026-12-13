@@ -1,0 +1,38 @@
+LIVE archived-answer completion and cleanup transcript
+--- archive contract ---
+
+## Archived 2026-12-12
+- [x] retention-trigger - Trigger Done retention (repo: sample) (kind: ship) (done 2026-12-12)
+- [x] archived-call - Archive answer decision (repo: sample) (kind: captain) (done 2026-12-12) (hold: fm-hold-v1:Y2FwdGFpbl9hcmNoaXZlX2RlY2lzaW9u) (hold-kind: captain)
+  Resolution recorded by fm-captain-hold.
+  Decision digest: 0a0351631927bdee74b602f9aa8dc3e7a06ed44f2a6e12bf131161a91b6de75b
+  Resolution mode: answered
+
+  Captain decision:
+  Use the archived captain answer.
+
+  Captain hold origin: archived-review
+
+  Origin: archived-review
+
+
+## Archived 2026-12-12
+- [x] archived-review - Investigate archive-backed captain answer data/archived-review/report.md (repo: sample) (kind: scout) (reported 2026-12-12)
+--- completion verification ---
+verified: archived-review captain-call inventory
+complete: archived-review captain-call inventory reviewed (archived-call)
+--- wrong-origin refusal ---
+fm-captain-hold: captain-held task archived-call was held for origin archived-review, not other-review; hold a task for other-review or list the right one
+--- teardown outcome ---
+teardown archived-review complete (window lab:fm-archived-review, worktree /private/var/folders/2b/1c12ydjx3_gb17nw0dn28wc40000gn/T/fm-lab.t2omPK/projects/missing-archived)
+Backlog: archived-review is closed in /private/var/folders/2b/1c12ydjx3_gb17nw0dn28wc40000gn/T/fm-lab.t2omPK/data/backlog.md. Run bin/fm-tasks-axi.sh ready for dependency-cleared candidates, check date gates, and dispatch only work whose blockers are gone and date is due.
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/2b/1c12ydjx3_gb17nw0dn28wc40000gn/T/fm-lab.t2omPK
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  2 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+--- safety assertions ---
+live_backlog_call_absent=yes; archived_answer_verified=yes; wrong_origin_refused=yes; teardown_succeeded=yes; endpoint_window_removed=yes; archived_origin_closed=yes

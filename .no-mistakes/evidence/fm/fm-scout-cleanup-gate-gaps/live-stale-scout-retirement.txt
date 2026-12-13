@@ -1,0 +1,40 @@
+LIVE stale-slot retirement and live-owner refusal transcript
+--- live owner refusal stderr ---
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/2b/1c12ydjx3_gb17nw0dn28wc40000gn/T/fm-lab.7O5tn1
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+●  WATCHER DOWN - SUPERVISION IS OFF
+●  2 task(s) in flight, but no watcher has a fresh beacon (last beat: never, grace 300s).
+●  Trust the emitted supervision protocol for this harness; do not use shell & for watcher repair.
+●  This is a supervision warning only; the guarded operation WILL still run.
+●  repair missing watcher supervision according to the session-start block for this harness; do not use shell &.
+●━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+REFUSED: task new-scout's recorded worktree /private/var/folders/2b/1c12ydjx3_gb17nw0dn28wc40000gn/T/fm-lab.7O5tn1/pool/1/sample is also task old-scout's recorded worktree.
+Returning that pool slot would kill old-scout's processes and reset its copy, so nothing was changed - not even with --force.
+Reconcile whichever record is wrong (bin/fm-crew-state.sh new-scout; bin/fm-crew-state.sh old-scout), then re-run teardown.
+--- stale scout retirement stderr ---
+fm-gate-refuse: gate agent lifecycle permitted only against lab home /private/var/folders/2b/1c12ydjx3_gb17nw0dn28wc40000gn/T/fm-lab.7O5tn1
+WARNING: watcher still down (same stale episode; last beat: never, grace 300s) - full banner already printed this episode.
+warning: scout old-scout's endpoint is gone; retiring its records and leaving the pool slot to task new-scout.
+--- retained captain-held scout row ---
+task:
+  id: old-scout
+  title: Investigate stale slot data/old-scout/report.md
+  state: queued
+  blocked: no
+  blocked_by: none
+  held: yes
+  hold_reason: "fm-hold-v1:Y2FwdGFpbl9wZW5kaW5n"
+  hold_kind: captain
+  hold_until: "-"
+  kind: scout
+  repo: sample
+  priority: "-"
+  created: 2026-12-12
+  closed: "-"
+  deps: none
+  links: "report:data/old-scout/report.md"
+  body: "Captain hold set: 2026-12-13T03:53:40Z\n\nDeliverable of the finished work: report data/old-scout/report.md"
+--- real tmux lab owner inventory ---
+lab:fm-new-scout
+--- safety assertions ---
+live_owner_refused_without_mutation=yes; stale_metadata=removed; current_metadata=present; shared_slot_sentinel=present; live_owner_window=present
